@@ -5,60 +5,36 @@
 ** my_amazing_sorter
 */
 
-#include "my.h"
+#include "pushswap.h"
 #include <stdlib.h>
-
-void sa(int *array)
-{
-    for (int i = 0; i < 1; i++) {
-        int tmp = array[i];
-        array[i] = array[i + 1];
-        array[i + 1] = tmp;
-    }
-}
-
-void ra(int *array)
-{
-    for (int i = 0; array[i + 1] != '\0'; i++) {
-        int tmp = array[i];
-        array[i] = array[i + 1];
-        array[i + 1] = tmp;
-    }
-}
-
-void rra(int *array)
-{   
-    int i = 0;
-    for (i = 0; array[i] != '\0'; i++){
-    }
-    for (int j = i - 1; j != 0; j--) {
-        int tmp = array[j];
-        array[j] = array[j - 1];
-        array[j - 1] = tmp;
-    }
-}
 
 int main(int argc, char **argv)
 {
-    int f = 0 ;
+    int size = argc - 1;
     int *list = malloc(sizeof(int) * argc);
     int *list2 = malloc(sizeof(int) * argc);
+
     for (int i = 0; i < argc - 1; i++) {
         list[i] = my_str_int(argv[i + 1]);
     }
-    
-    //sa(list);
-    while (list[f] != '\0') {
-        my_put_nbr(list[f]);
+
+    pb(list, list2, size);
+    pa(list, list2, size);    
+    //rrr(list, list2, size);
+
+    int i = 0 ;
+   /* while (i < size) {
+        my_put_nbr(list[i]);
         my_putchar(' ');
-        f++;
+        i++;
     }
     my_putchar('\n');
-    while (list2[f] != '\0') {
-        my_put_nbr(list2[f]);
+    i = 0;
+    while (list2[i] < size) {
+        my_put_nbr(list2[i]);
         my_putchar(' ');
-        f++;
-    }
+        i++;
+    }*/
     my_putchar('\n');
     free(list);
     free(list2);

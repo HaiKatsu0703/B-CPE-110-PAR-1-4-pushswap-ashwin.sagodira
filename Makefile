@@ -5,7 +5,11 @@
 ## task01
 ##
 
-SRC	=	src/pushswap.c
+SRC	=	src/pushswap.c	\
+		src/swap.c	\
+		src/rotate.c	\
+		src/reverse_rotate.c	\
+		src/push.c
 
 OBJ	=	$(SRC)
 
