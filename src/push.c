@@ -27,15 +27,18 @@ int pb(int *list, int *list2, int size)
 {
     int tmp;
     int i = 0;
-    for (i = 0; i < size / 2 + 1; i++) {
+    for (i = 0; i < size / 2; i++) {
         list2[i] = list[i];
-        list[i] = list[i + (size / 2)];
+        my_putstr("pb");
+        my_putstr(" ");
     }
+    for (int z = 0; z <= size / 2; z++)
+        list[z] = list[z + (size / 2)];
+
     for (int j = size / 2 + 1; j < size; j++)
         list[j] = 0;
+    list2[size / 2] = 9;
     //my_revstr_push(list2, size / 2);
-    my_putstr("PB");
-    my_putstr(" ");
 }
 
 int pa(int *list, int *list2, int size)
@@ -54,9 +57,9 @@ int pa(int *list, int *list2, int size)
     }
     for (int j = 0; j < size; j++) {
         list[j] = list2[j];
+        my_putstr("pa");
+        my_putstr(" ");
     }
     for (int clear = 0; clear < size * 2; clear++)
         list2[clear] = 0;
-    my_putstr("PA");
-    my_putstr(" ");
 }

@@ -10,6 +10,7 @@
 
 int main(int argc, char **argv)
 {
+    int status = 0;
     int size = argc - 1;
     int *list = malloc(sizeof(int) * argc);
     int *list2 = malloc(sizeof(int) * argc);
@@ -17,13 +18,35 @@ int main(int argc, char **argv)
     for (int i = 0; i < argc - 1; i++) {
         list[i] = my_str_int(argv[i + 1]);
     }
+    list[size] = 9;
+    for (int z = 0; z < size; z++) {    // Vérification si déja dans ordre
+        if (list[z] > list[z + 1]) {
+            pb(list, list2,size);
+            z = size + 1;
+            status = 1;
+        }
+    }
+    int f = 0;
 
-    pb(list, list2, size);
-    pa(list, list2, size);    
-    //rrr(list, list2, size);
+    if (status == 1)
+        calc_a(list, size);
+        calc_b(list2, size);
+        ra(list, size * 2);
+        pa(list, list2, size);
+        /*for (int i = 0; i < size; i++) {
+            if (list[i] > list2[f]) {
+                for (int p = 0; p < f; p++)
+                    ra(list, size);
+                pa(list, list2, size);
+                i = 0;
+            }
+        }*/
+
 
     int i = 0 ;
-   /* while (i < size) {
+
+    my_putchar('\n');
+    while (i < size) {
         my_put_nbr(list[i]);
         my_putchar(' ');
         i++;
@@ -34,7 +57,7 @@ int main(int argc, char **argv)
         my_put_nbr(list2[i]);
         my_putchar(' ');
         i++;
-    }*/
+    }
     my_putchar('\n');
     free(list);
     free(list2);

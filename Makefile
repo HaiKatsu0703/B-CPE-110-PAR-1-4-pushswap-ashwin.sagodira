@@ -9,7 +9,8 @@ SRC	=	src/pushswap.c	\
 		src/swap.c	\
 		src/rotate.c	\
 		src/reverse_rotate.c	\
-		src/push.c
+		src/push.c	\
+		src/calc.c
 
 OBJ	=	$(SRC)
 

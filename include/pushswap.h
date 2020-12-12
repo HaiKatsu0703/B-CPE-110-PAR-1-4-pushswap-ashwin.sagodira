@@ -21,5 +21,7 @@ void rrb(int *list, int size);
 void rrr(int *list, int *list2, int size);
 int pb(int *list, int *list2, int size);
 int pa(int *list, int *list2, int size);
+void calc_b(int *list, int size);
+void calc_a(int *list, int size);
 
 #endif
