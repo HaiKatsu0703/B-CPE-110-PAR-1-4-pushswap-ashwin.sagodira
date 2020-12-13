@@ -27,10 +27,13 @@ int pb(int *list, int *list2, int size)
 {
     int tmp;
     int i = 0;
+    int j = 0;
     for (i = 0; i < size / 2; i++) {
         list2[i] = list[i];
         my_putstr("pb");
-        my_putstr(" ");
+        if (j = 1 && i < size / 2 - 1)
+            my_putstr(" ");   
+        j = 1; 
     }
     for (int z = 0; z <= size / 2; z++)
         list[z] = list[z + (size / 2)];
@@ -57,8 +60,8 @@ int pa(int *list, int *list2, int size)
     }
     for (int j = 0; j < size; j++) {
         list[j] = list2[j];
-        my_putstr("pa");
         my_putstr(" ");
+        my_putstr("pa");
     }
     for (int clear = 0; clear < size * 2; clear++)
         list2[clear] = 0;

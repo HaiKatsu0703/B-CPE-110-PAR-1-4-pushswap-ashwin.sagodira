@@ -19,7 +19,7 @@ int main(int argc, char **argv)
         list[i] = my_str_int(argv[i + 1]);
     }
     list[size] = 9;
-    for (int z = 0; z < size; z++) {    // Vérification si déja dans ordre
+    for (int z = 0; z <= size; z++) {    // Vérification si déja dans ordre
         if (list[z] > list[z + 1]) {
             pb(list, list2,size);
             z = size + 1;
@@ -28,19 +28,20 @@ int main(int argc, char **argv)
     }
     int f = 0;
 
-    if (status == 1)
+    if (status == 1) {
         calc_a(list, size);
         calc_b(list2, size);
-        ra(list, size * 2);
-        pa(list, list2, size);
-        /*for (int i = 0; i < size; i++) {
-            if (list[i] > list2[f]) {
-                for (int p = 0; p < f; p++)
-                    ra(list, size);
-                pa(list, list2, size);
-                i = 0;
+        for (int i = 0; i < 1; i++)
+            if (list2[f] < list[i]) {
+                for (int j = 0; j != i; j++) {
+                    rra(list, size * 2);
+                    pa(list, list2, size);
+                    list2[f] = 0;
+                    f++;
+                }
             }
-        }*/
+    }
+
 
 
     int i = 0 ;

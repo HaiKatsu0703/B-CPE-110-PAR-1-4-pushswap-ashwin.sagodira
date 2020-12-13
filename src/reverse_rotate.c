@@ -15,6 +15,9 @@ void rra(int *list, int size)
         int tmp = list[size];
         list[size] = list[size - 1];
         list[size - 1] = tmp;
+        my_putstr(" ");
+        my_putstr("rra");
+        
     }
 }
 
@@ -26,6 +29,8 @@ void rrb(int *list, int size)
         int tmp = list[size];
         list[size] = list[size - 1];
         list[size - 1] = tmp;
+        my_putstr(" ");
+        my_putstr("rrb");
     }
 }
 
@@ -33,6 +38,6 @@ void rrr(int *list, int *list2, int size)
 {   
     rra(list, size);
     rrb(list2, size);
-    my_putstr("rrr");
     my_putstr(" ");
+    my_putstr("rrr");
 }

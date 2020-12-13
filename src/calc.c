@@ -25,7 +25,7 @@ void calc_b(int *list, int size)
 
 void calc_a(int *list, int size)
 {
-    for (int o = 0; o < size / 2 - 1; o++) {
+    for (int o = 0; o < size / 2; o++) {
         if (list[o] > list[o + 1]) {
             for (int j = 0; j < o; j++) {
                 ra(list, size);

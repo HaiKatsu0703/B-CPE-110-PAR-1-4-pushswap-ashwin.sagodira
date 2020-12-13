@@ -14,7 +14,7 @@ SRC	=	src/pushswap.c	\
 
 OBJ	=	$(SRC)
 
-NAME = sort
+NAME = push_swap
 
 all:	makelib
 	gcc -o $(NAME) $(SRC) -I include/ -L lib/my/ -lmy -g
