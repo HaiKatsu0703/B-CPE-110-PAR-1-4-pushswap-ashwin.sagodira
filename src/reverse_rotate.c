@@ -9,29 +9,27 @@
 
 void rra(int *list, int size)
 {   
-    int i = 0;
-    size = size / 2;
-    for (int j = 0; size > j; size--) {
-        int tmp = list[size];
-        list[size] = list[size - 1];
-        list[size - 1] = tmp;
-        my_putstr(" ");
-        my_putstr("rra");
-        
+    int tmp;
+
+    for (int i = size - 2; i > -1; i--) {
+        tmp = list[i];
+        list[i] = list[i + 1];
+        list[i + 1] = tmp;
     }
+    my_putstr(" rra");
 }
 
 void rrb(int *list, int size)
 {   
-    int i = 0;
-    size /= 2 + 1;
-    for (int j = 0; size > j; size--) {
+    int i = size / 2 - 1;
+    size = size / 2 - 1;
+    for (int j = 0; j < i; j++) {
         int tmp = list[size];
         list[size] = list[size - 1];
         list[size - 1] = tmp;
-        my_putstr(" ");
-        my_putstr("rrb");
+        size--;
     }
+    my_putstr(" rrb");
 }
 
 void rrr(int *list, int *list2, int size)

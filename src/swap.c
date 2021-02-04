@@ -13,9 +13,8 @@ void sa(int *list)
         int tmp = list[i];
         list[i] = list[i + 1];
         list[i + 1] = tmp;
-        my_putstr(" ");
-        my_putstr("sa");
     }
+    my_putstr(" sa");
 }
 
 void sb(int *list)
@@ -24,9 +23,8 @@ void sb(int *list)
         int tmp = list[i];
         list[i] = list[i + 1];
         list[i + 1] = tmp;
-        my_putstr(" ");
-        my_putstr("sb");
     }
+    my_putstr(" sb");
 }
 
 void sc(int *list, int *list2)

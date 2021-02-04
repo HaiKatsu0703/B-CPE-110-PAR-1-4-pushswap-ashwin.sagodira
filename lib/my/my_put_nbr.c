@@ -18,6 +18,10 @@ int my_put_nbr(int nb)
     int z = (nb % 10);
     char a = '0';
 
+    if (nb < 0) {
+        my_putchar_three('-');
+        nb = nb * (-1);
+    }
     if (nb >= 0)
     {
         if (nb >= 10)
@@ -27,10 +31,6 @@ int my_put_nbr(int nb)
         }
         else
             my_putchar_three(nb + a);
-    }
-    if (nb < 0) {
-        my_putchar_three('-');
-        my_put_nbr(nb * (-1));
     }
     return 0;
 }

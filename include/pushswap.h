@@ -9,6 +9,7 @@
 #define PUSHSWAP_H
 
 #include "my.h"
+#include <stdlib.h>
 
 void sa(int *list);
 void sb(int *list);
