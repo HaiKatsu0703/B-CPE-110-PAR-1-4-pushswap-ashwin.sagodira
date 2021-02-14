@@ -12,8 +12,10 @@ void do_calc(int *list, int *list2, int size, int f)
     my_putstr("sa sa");
     for (int i = 0; i < size - 1; i++) {
         if (list[i] > list[i + 1]) {
-            for (int j = 0; j < i; j++)
+            for (int j = 0; j < i; j++) {
                 ra(list, size);
+                my_putstr(" ra");
+            }
             pb(list, list2, f);
             f++;
             ra(list, size);
@@ -23,8 +25,10 @@ void do_calc(int *list, int *list2, int size, int f)
             rra(list, size);
             f--;
             pa(list, list2, f);
-            for (int j = 0; j < i; j++)
+            for (int j = 0; j < i; j++) {
                 rra(list, size);
+                my_putstr(" rra");
+            }
             i = -1;
         }
     }
@@ -45,29 +49,10 @@ int main(int argc, char **argv)
             status = 1;
             return 0;
         }
-    if (status == 0) {
+    if (status == 0 && argc > 2) {
         do_calc(list, list2, size, f);
         my_putchar('\n');
         free(list);
         free(list2);
     }
 }
-
-/*
-int i = 0;
-
-my_putchar('\n');
-while (i < size)
-{
-my_put_nbr(list[i]);
-my_putchar(' ');
-i++;
-}
-my_putchar('\n');
-i = 0;
-while (list2[i] < size)
-{
-my_put_nbr(list2[i]);
-my_putchar(' ');
-i++;
-}*/

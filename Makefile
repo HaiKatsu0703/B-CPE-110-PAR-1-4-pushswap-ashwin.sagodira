@@ -16,8 +16,11 @@ OBJ	=	$(SRC)
 
 NAME = push_swap
 
-all:	makelib
+$(NAME):
 	gcc -o $(NAME) $(SRC) -I include/ -L lib/my/ -lmy -g
+
+
+all:	makelib
 
 makelib:
 	make -C lib/my
@@ -33,4 +36,4 @@ clean:
 
 fclean: clean
 
-re: fclean
+re: fclean $(NAME)

@@ -15,7 +15,6 @@ void ra(int *list, int size)
         list[i] = list[i + 1];
         list[i + 1] = tmp;
     }
-    my_putstr(" ra");
 }
 void rb(int *list, int size)
 {
