@@ -16,7 +16,7 @@ OBJ	=	$(SRC)
 
 NAME = push_swap
 
-$(NAME):
+$(NAME):	makelib
 	gcc -o $(NAME) $(SRC) -I include/ -L lib/my/ -lmy -g
 
 
